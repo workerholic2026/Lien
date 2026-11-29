@@ -1,0 +1,25 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>클로드 버그헌터 — 설치 두 줄 · 내 서비스 점검 요청문 · 지켜야 할 것 | LIEN</title><meta name="description" content="설치 두 줄 · 내 서비스 방어 점검 요청문 · 허락 범위 확인">
+<meta property="og:title" content="클로드 버그헌터 — 설치 두 줄 · 내 서비스 점검 요청문 · 지켜야 할 것 | LIEN"><meta property="og:description" content="설치 두 줄 · 내 서비스 방어 점검 요청문 · 허락 범위 확인">
+<link rel="icon" href="../../icon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../style.css"></head><body><div class="wrap"><div class="bar"><a class="back" href="../../">‹ 자료실</a><svg viewBox="0 0 120 104" width="46" xmlns="http://www.w3.org/2000/svg" aria-label="LIEN"><path d="M14 58 A46 46 0 0 1 106 58" fill="none" stroke="#181A16" stroke-width="6"/><text x="60" y="100" text-anchor="middle" font-family="Arial Black, Arial" font-weight="900" font-size="38" fill="#181A16">LIEN</text></svg><span style="width:70px"></span></div><span class="tag">따라 하기 자료</span><h2>클로드 버그헌터 — 설치 두 줄 · 내 서비스 점검 요청문 · 지켜야 할 것</h2><div class="meta">2026-12-02 · 카드뉴스 「<a href="../../cards/2026-11-29-claude-bughunter-card/">해커 보고서 681건, AI가 공부했어요</a>」 이어 보기</div><div class="exp"><b>이 자료는 뭔가요?</b><p>보안 연구자 사친 샤르마가 무료로 공개한 「클로드 버그헌터(elementalsouls/Claude-BugHunter)」를 쉽게 정리했어요. 클로드 코드에 붙이는 보안 점검 기술 묶음(85개)이에요. 회사 공식 도구는 아니에요.</p></div><div class="warn"><b>⚠️ 먼저 꼭 — 허락받은 곳에만</b><p>만든 사람의 안내 그대로, 내 것이거나 서면으로 점검 허락을 받은 곳에만 써요.
+· 써도 되는 곳: 내가 만든 서비스, 버그바운티 프로그램이 허락한 범위, 연습용으로 일부러 취약하게 만든 사이트
+· 안 되는 곳: 남의 사이트, 허락 없는 곳 — 몰래 쓰면 불법이에요</p></div><div class="step"><span class="n">1</span><div><b>설치 — 클로드 코드에 두 줄</b><i>클로드 코드 입력창에 한 줄씩 넣어요.
+
+/plugin marketplace add elementalsouls/Claude-BugHunter
+
+/plugin install claude-bughunter@elementalsouls
+
+설치 중에 해커원 아이디·토큰을 물어보면 비워 두고 넘어가도 돼요(없어도 다 써요).</i></div></div><div class="step"><span class="n">2</span><div><b>내 서비스 점검 요청문 — 그대로 복사</b><i>내 서비스 코드 폴더에서 클로드 코드를 열고 보내요.
+
+「내가 만든 이 프로젝트의 방어 점검(defensive review)이야. 코드를 읽고 웹 보안 10대 위험 기준으로 취약점을 찾아 줘. 특히 ① 주소 숫자를 바꾸면 남의 정보가 보이는지 ② 입력칸으로 해킹 코드가 들어갈 수 있는지 ③ 로그인 없이 들어가지는 화면이 있는지 봐 줘. 파일은 고치지 말고, 찾은 것마다 파일·줄 번호와 고치는 법을 표로 정리해 줘.」</i></div></div><div class="step"><span class="n">3</span><div><b>결과 고치기</b><i>표에서 위험한 것부터 하나씩:
+「1번만 고쳐 줘. 고친 다음 내가 직접 확인하는 방법도 알려 줘.」
+한 번에 다 고치라고 하면 어디서 고장 났는지 찾기 어려워요.</i></div></div><div class="warn"><b>⚠️ 알아 두세요</b><p>· 공격처럼 보이는 작업은 클로드 안전장치가 거절할 수 있어요. 내 코드 점검이면 「내 코드 방어 점검」이라고 사실대로 말하면 돼요
+· 허락받은 버그바운티·모의해킹을 하는 분은 앤트로픽의 사이버 인증 프로그램(무료 신청)을 안내하고 있어요
+· 점검 결과도 놓치는 게 있을 수 있어요. 돈이 오가는 서비스라면 전문가 점검도 받아 보세요
+· 화면과 설명은 영어예요</p></div><div class="exp"><b>공식 주소</b><p>· 원본 저장소: https://github.com/elementalsouls/Claude-BugHunter
+· 앤트로픽 사이버 인증 프로그램 안내: https://claude.com/form/cyber-use-case</p></div>
+<div class="foot">LIEN · 당신에게 꼭 필요한 AI 소식과 꿀팁<br><a href="https://www.instagram.com/ai_lien_news/">@ai_lien_news</a></div></div></body></html>
