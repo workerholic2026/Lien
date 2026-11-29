@@ -1,0 +1,22 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>메타 화면 부품 모음(아스트릭스) — 설치 순서 · AI에게 붙여 넣는 요청문 | LIEN</title><meta name="description" content="설치 세 줄 · AI용 설명서 깔기 · 그대로 붙여 넣는 요청문">
+<meta property="og:title" content="메타 화면 부품 모음(아스트릭스) — 설치 순서 · AI에게 붙여 넣는 요청문 | LIEN"><meta property="og:description" content="설치 세 줄 · AI용 설명서 깔기 · 그대로 붙여 넣는 요청문">
+<link rel="icon" href="../../icon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../style.css"></head><body><div class="wrap"><div class="bar"><a class="back" href="../../">‹ 자료실</a><svg viewBox="0 0 120 104" width="46" xmlns="http://www.w3.org/2000/svg" aria-label="LIEN"><path d="M14 58 A46 46 0 0 1 106 58" fill="none" stroke="#181A16" stroke-width="6"/><text x="60" y="100" text-anchor="middle" font-family="Arial Black, Arial" font-weight="900" font-size="38" fill="#181A16">LIEN</text></svg><span style="width:70px"></span></div><span class="tag">따라 하기 자료</span><h2>메타 화면 부품 모음(아스트릭스) — 설치 순서 · AI에게 붙여 넣는 요청문</h2><div class="meta">2026-12-01</div><div class="exp"><b>이 자료는 뭔가요?</b><p>메타(페이스북·인스타그램 회사)가 8년 동안 회사 안에서 쓰던 화면 부품 모음 「아스트릭스(meta/astryx)」를 무료로 공개했어요. 버튼·입력칸·표·메뉴 같은 화면 조각이 미리 만들어져 있고, AI가 읽는 설명서까지 깔아 줘서 클로드 코드 같은 AI가 짐작으로 화면을 새로 그리지 않고 이 부품으로 만들게 해요.</p></div><div class="step"><span class="n">1</span><div><b>준비물</b><i>· 리액트 19 이상으로 만드는 웹 프로젝트 (AI한테 「리액트로 만들어 줘」 하고 시작한 프로젝트면 거의 맞아요)
+· 컴퓨터에 노드(Node.js)가 깔려 있어야 해요
+· 클로드 코드·코덱스 같은 AI 코딩 도구</i></div></div><div class="step"><span class="n">2</span><div><b>설치 — 프로젝트 폴더에서 두 줄</b><i>npm install @astryxdesign/core @astryxdesign/theme-neutral @stylexjs/stylex
+
+npm install -D @astryxdesign/cli
+
+(pnpm·yarn 을 쓰면 공식 설명서의 같은 줄을 쓰세요)</i></div></div><div class="step"><span class="n">3</span><div><b>AI용 설명서 깔기 — 화면 만들기 전에 한 번</b><i>npx @astryxdesign/cli init
+
+이 한 줄이 시작 순서를 보여 주고, 아스트릭스 안내를 AGENTS.md·CLAUDE.md 파일에 저장해요. 그러면 AI가 화면을 만들 때 이 파일을 먼저 읽고, 짐작하지 않고 아스트릭스 부품으로 만들어요.</i></div></div><div class="step"><span class="n">4</span><div><b>AI에게 그대로 붙여 넣는 요청문</b><i>「이 프로젝트는 아스트릭스(@astryxdesign/core) 부품으로만 화면을 만들어 줘. 먼저 CLAUDE.md 의 아스트릭스 안내를 읽고, 버튼·입력칸·표·메뉴는 새로 만들지 말고 아스트릭스에 있는 부품을 써. 필요한 부품이 있는지 모르겠으면 npx astryx component --list 로 찾아보고, 없을 때만 나한테 먼저 물어봐.」</i></div></div><div class="step"><span class="n">5</span><div><b>테마로 분위기 바꾸기</b><i>테마가 7가지예요: neutral · butter · chocolate · matcha · stone · gothic · y2k
+바꾸고 싶으면 AI한테 「아스트릭스 테마를 matcha 로 바꿔 줘」라고 하면 돼요. 공식 사이트에서 먼저 눌러 보고 고를 수 있어요.</i></div></div><div class="warn"><b>⚠️ 알아 두세요</b><p>· 아직 시험판(Beta)이라 바뀌는 부분이 있을 수 있어요
+· 리액트로 만드는 웹 화면용이에요. 노코드 도구에 바로 꽂아 쓰는 건 아니에요
+· 누구나 무료로 쓸 수 있어요 (MIT 공개 허락)
+· 화면·설명서는 영어예요</p></div><div class="exp"><b>공식 주소</b><p>· 원본 저장소: https://github.com/meta/astryx
+· 공식 사이트(부품 보기·실험장): https://astryx.atmeta.com</p></div>
+<div class="foot">LIEN · 당신에게 꼭 필요한 AI 소식과 꿀팁<br><a href="https://www.instagram.com/ai_lien_news/">@ai_lien_news</a></div></div></body></html>
