@@ -1,0 +1,36 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>알리바바 AI 코드 검사 도구 — 설치 두 줄 · 처음 쓰는 순서 · 안전하게 쓰는 법 | LIEN</title><meta name="description" content="클로드 코드 설치 두 줄 · 키 없이 쓰는 법 · 가짜 설치 파일 피하기">
+<meta property="og:title" content="알리바바 AI 코드 검사 도구 — 설치 두 줄 · 처음 쓰는 순서 · 안전하게 쓰는 법 | LIEN"><meta property="og:description" content="클로드 코드 설치 두 줄 · 키 없이 쓰는 법 · 가짜 설치 파일 피하기">
+<link rel="icon" href="../../icon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../style.css"></head><body><div class="wrap"><div class="bar"><a class="back" href="../../">‹ 자료실</a><svg viewBox="0 0 120 104" width="46" xmlns="http://www.w3.org/2000/svg" aria-label="LIEN"><path d="M14 58 A46 46 0 0 1 106 58" fill="none" stroke="#181A16" stroke-width="6"/><text x="60" y="100" text-anchor="middle" font-family="Arial Black, Arial" font-weight="900" font-size="38" fill="#181A16">LIEN</text></svg><span style="width:70px"></span></div><span class="tag">따라 하기 자료</span><h2>알리바바 AI 코드 검사 도구 — 설치 두 줄 · 처음 쓰는 순서 · 안전하게 쓰는 법</h2><div class="meta">2026-11-30</div><div class="exp"><b>이 자료는 뭔가요?</b><p>알리바바가 깃허브에 무료로 공개한 AI 코드 검사 도구 「오픈 코드 리뷰(alibaba/open-code-review)」를 쉽게 정리했어요. 바뀐 코드를 읽고 문제가 있는 줄마다 설명을 달아 주는 검사(리뷰) 도구예요. 코드를 대신 고쳐 주는 도구는 아니고, 고치는 건 내가(또는 내 AI 코딩 도구가) 해요.</p></div><div class="warn"><b>⚠️ 설치 전에 꼭 — 이름을 정확히</b><p>알리바바 이름을 흉내 낸 악성 설치 파일이 퍼진 적이 있어요(보안 업체 보고, 2026년 7월부터). 이름이 비슷한 가짜(예: open-code-review-alibaba)도 있어요.
+공식 이름은 이것뿐이에요.
+· 깃허브: alibaba/open-code-review
+· 설치 파일: @alibaba-group/open-code-review</p></div><div class="step"><span class="n">1</span><div><b>준비물</b><i>· Git 2.41 이상 (윈도우·맥·리눅스 모두 돼요)
+· 검사 프로그램(ocr)을 먼저 깔아 두면 편해요. 터미널에 한 줄:
+npm install -g @alibaba-group/open-code-review</i></div></div><div class="step"><span class="n">2</span><div><b>클로드 코드에 설치 — 두 줄</b><i>클로드 코드 입력창에 한 줄씩 넣어요.
+
+/plugin marketplace add alibaba/open-code-review
+
+/plugin install open-code-review@open-code-review
+
+코덱스·커서 등 다른 도구는 원본 저장소의 설치 안내(plugins 폴더)를 보세요.</i></div></div><div class="step"><span class="n">3</span><div><b>따로 AI 키가 없다면 — 「위임 모드」로 시작</b><i>검사할 프로젝트에서 클로드 코드를 열고 이렇게 입력해요.
+
+/open-code-review:delegate-review
+
+이 방식은 클로드 코드가 이미 쓰는 AI로 검사해요. 따로 AI 회사 키를 넣을 필요가 없어요. 대신 클로드 코드 사용량은 그대로 써요.</i></div></div><div class="step"><span class="n">4</span><div><b>AI 키가 있다면 — 「기본 모드」</b><i>터미널에서 한 번만 설정해요.
+ocr config provider   ← 쓸 AI 회사 고르기
+ocr config model      ← 모델 고르기
+
+그다음 검사할 프로젝트 폴더에서:
+ocr review            ← 지금 바뀐 코드 검사
+ocr scan              ← 프로젝트 전체 검사</i></div></div><div class="step"><span class="n">5</span><div><b>결과 읽고 고치기</b><i>결과는 파일 이름과 줄 번호, 그리고 그 줄의 문제 설명으로 나와요. 하나씩 확인해서 맞는 지적만 고쳐요. 고칠 때는 내 AI 코딩 도구에 「이 지적 1번만 고쳐 줘. 고친 뒤 내가 확인하는 방법도 알려 줘」처럼 하나씩 맡기면 어디서 고장 났는지 찾기 쉬워요.</i></div></div><div class="exp"><b>중국 회사 도구인데, 내 코드는 괜찮을까요?</b><p>· 코드가 전부 공개된 무료 도구(아파치 2.0)예요
+· 내 컴퓨터에서 돌아가고, 검사할 코드는 알리바바가 아니라 내가 이용하는 AI 모델(오픈AI·앤트로픽·구글 등)로만 전달돼요(공식 보안 문서). 보관은 그 AI 회사의 정책을 따라요
+· 사용 기록 보내기 기능은 기본으로 꺼져 있고, 질문·답 내용은 보내지 않는다고 공식 문서에 적혀 있어요
+· 2026-11-28 기준 이 도구 자체의 취약점·유출 보고는 찾지 못했어요</p></div><div class="warn"><b>⚠️ 알아 두세요</b><p>· 오류를 전부 찾아 주진 않아요. 알리바바도 엉뚱한 지적을 줄이는 대신 놓치는 비율은 일반 AI보다 높다고 밝혔어요. 1차 검사로 쓰세요
+· 「7%→34%」 같은 숫자는 알리바바가 직접 시험해 발표한 결과예요
+· 회사 코드라면 회사 보안 담당자에게 먼저 확인하세요</p></div><div class="exp"><b>공식 주소</b><p>· 원본 저장소: https://github.com/alibaba/open-code-review
+· 한국어 소개문: https://github.com/alibaba/open-code-review/blob/main/docs/i18n/README.ko-KR.md</p></div>
+<div class="foot">LIEN · 당신에게 꼭 필요한 AI 소식과 꿀팁<br><a href="https://www.instagram.com/ai_lien_news/">@ai_lien_news</a></div></div></body></html>
