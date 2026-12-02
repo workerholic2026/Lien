@@ -1,0 +1,65 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>내 사이트에 엑셀 같은 표 넣기 — 유니버 설치 요청문 · 무료/유료 구분 | LIEN</title><meta name="description" content="사례 4가지 · AI 코딩 도구에 붙여 넣는 요청문 5개 · 무료/유료 구분">
+<meta property="og:title" content="내 사이트에 엑셀 같은 표 넣기 — 유니버 설치 요청문 · 무료/유료 구분 | LIEN"><meta property="og:description" content="사례 4가지 · AI 코딩 도구에 붙여 넣는 요청문 5개 · 무료/유료 구분">
+<link rel="icon" href="../../icon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../style.css"></head><body><div class="wrap"><div class="bar"><a class="back" href="../../">‹ 자료실</a><svg viewBox="0 0 120 104" width="46" xmlns="http://www.w3.org/2000/svg" aria-label="LIEN"><path d="M14 58 A46 46 0 0 1 106 58" fill="none" stroke="#181A16" stroke-width="6"/><text x="60" y="100" text-anchor="middle" font-family="Arial Black, Arial" font-weight="900" font-size="38" fill="#181A16">LIEN</text></svg><span style="width:70px"></span></div><span class="tag">따라 하기 자료</span><h2>내 사이트에 엑셀 같은 표 넣기 — 유니버 설치 요청문 · 무료/유료 구분</h2><div class="meta">2026-12-02</div><div class="exp"><b>이 자료는 뭔가요?</b><p>유니버(Univer)는 표 계산·문서 편집기를 내 사이트나 앱 안에 넣는 공개 개발 도구예요(깃허브 별 3만 2천 개 넘음, 2026-12-02 기준). 상업용 서비스에 넣어도 되는 공개 사용 허락(아파치 2.0)을 따라요.
+
+코딩을 몰라도 클로드 코드·커서·챗GPT 같은 AI 코딩 도구에 아래 요청문을 붙여 넣으면 내 프로젝트에 표를 넣을 수 있게 정리했어요.</p></div><div class="exp"><b>이렇게 써요 — 사례 4가지</b><p>보여 주기만 하는 표가 아니라, 방문자나 직원이 내 사이트 안에서 바로 입력하고 고치고 계산하는 표예요.
+
+① 가게 관리 페이지: 직원이 오늘 매출을 넣으면 요일별·주간 합계가 저절로 바뀌어요
+② 견적 계산: 인쇄소·꽃집·청소업체 홈페이지에서 손님이 수량만 넣으면 금액·부가세·총액이 바로 나와요
+③ 공지문·안내문: 영업시간 안내, 이용 안내를 사이트 안 문서 편집기에서 바로 써요
+④ 재고표·예약표·근무표: 직원이 사이트에서 같은 표를 열어 고쳐요 (여러 명이 동시에 고치기는 유료)</p></div><div class="step"><span class="n">1</span><div><b>처음 넣기 — 아래 글을 AI 코딩 도구에 그대로</b><i>지금 이 프로젝트에 유니버(Univer) 스프레드시트를 넣어 줘.
+
+· 공식 시작 방법대로 @univerjs/presets 와 @univerjs/preset-sheets-core 를 설치하고, UniverSheetsCorePreset 으로 만들어 줘
+· 메뉴는 한국어(ko-KR)로 나오게 해 줘
+· [페이지 이름] 페이지 가운데에 표를 넣고, 화면 크기에 맞게 늘어나게 해 줘
+· 무료 공개판(아파치 2.0) 패키지만 쓰고, 유료 패키지나 라이선스 키가 필요한 건 넣지 마
+· 페이지를 떠날 때 univer.dispose() 로 정리해 줘
+
+끝나면 내가 어떤 주소로 열어서 확인하면 되는지 알려 줘.
+
+💡 [페이지 이름]은 예: 「관리자 페이지」 「매출 관리」</i></div></div><div class="step"><span class="n">2</span><div><b>우리 표 모양 만들기 — 같은 대화에 이어서</b><i>방금 넣은 표를 [용도]로 쓸 거야. 첫 줄 제목은 [제목1, 제목2, 제목3, …]로 해 줘.
+
+· 첫 줄은 굵게, 연한 색 바탕
+· 숫자 칸은 1,000 단위 쉼표
+· 마지막 줄은 「합계」로 하고 위 칸을 더하는 수식(SUM)을 넣어 줘
+· 줄마다 합계가 필요하면 그 줄 숫자를 더하는 수식도 넣어 줘
+
+숫자를 바꾸면 합계가 저절로 바뀌는지 직접 확인하고 알려 줘.
+
+💡 [용도] 예: 이번 주 매출표 · 재고표 · 예약표 · 직원 근무표</i></div></div><div class="step"><span class="n">3</span><div><b>입력한 내용 저장하기 — 같은 대화에 이어서</b><i>표에 입력한 내용이 새로고침해도 남아 있게 해 줘.
+
+· 유니버의 공식 기능(univerAPI 로 통합 문서 데이터를 꺼내고 다시 불러오기)을 써 줘
+· 지금 이 프로젝트가 이미 쓰는 저장 방식(데이터베이스·파일 등)에 맞춰서 저장해 줘. 없으면 가장 간단한 방법을 먼저 제안하고 내 확인을 받은 뒤 만들어 줘
+· 저장할 때 화면에 「저장됨」이 잠깐 보이게 해 줘
+
+💡 여러 명이 동시에 같은 표를 고치는 기능은 유료(서버 기능)라서 이 방법은 한 사람이 쓰는 표에 맞아요.</i></div></div><div class="step"><span class="n">4</span><div><b>손님용 견적 계산 표 만들기 — 같은 대화에 이어서</b><i>손님이 보는 [페이지 이름] 페이지에 견적 계산 표를 만들어 줘.
+
+· 줄: [품목1], [품목2], [품목3] / 칸: 품목 · 수량 · 단가 · 금액
+· 금액 = 수량 × 단가 수식, 아래에 공급가 합계 · 부가세(10%) · 총액
+· 손님은 수량 칸만 고칠 수 있게 하고, 단가와 수식 칸은 못 고치게 막아 줘. 무료 공개판으로 안 되면 다른 방법을 제안해 줘
+· 수량 칸은 연한 노란색으로 표시해 줘
+
+💡 품목 예: 현수막 · 스티커 · 전단지</i></div></div><div class="step"><span class="n">5</span><div><b>공지문 편집기 넣기 — 같은 대화에 이어서</b><i>관리자 페이지에 유니버 문서 편집기를 하나 더 넣어 줘.
+
+· @univerjs/preset-docs-core 의 UniverDocsCorePreset 을 쓰고, 메뉴는 한국어(ko-KR)로
+· 제목은 「[문서 제목]」으로 시작하게 해 줘
+· 저장 방식은 3번 표와 같은 방식으로 맞춰 줘
+
+💡 문서 제목 예: 12월 영업시간 안내 · 이용 안내 · 환불 규정</i></div></div><div class="exp"><b>무료로 되는 것 (공개판)</b><p>· 표: 글자·칸 꾸미기, 칸 합치기, 틀 고정, 그림 넣기, 되돌리기
+· 계산·정리: 수식, 이름 붙인 범위, 필터, 정렬, 입력값 검사, 조건부 서식, 링크, 메모, 찾아 바꾸기
+· 문서: 글자 꾸미기, 문단, 목록, 링크, 메모
+· 메뉴 한국어 판 있음
+
+(깃허브 공식 소개글 「Open-source capabilities」 기준)</p></div><div class="warn"><b>⚠️ 유료인 것 · 알아 두세요</b><p>· 차트, 도형, 요약표(피벗) 같은 추가 기능은 따로 파는 유료 플러그인이에요
+· 여러 명이 동시에 고치기, 고친 기록, 엑셀 파일 변환은 유료 서버 기능이에요
+· 유료 기능을 무료로 시험하면 워터마크가 붙고 기능이 제한돼요
+· AI가 유료 패키지를 설치하려고 하면 「무료 공개판만 써 줘」라고 다시 말해 주세요
+· 판 번호가 다른 @univerjs 패키지를 섞으면 오류가 나요. 「유니버 패키지는 모두 같은 판으로 맞춰 줘」라고 덧붙이면 돼요</p></div><div class="exp"><b>공식 주소</b><p>· 깃허브: https://github.com/dream-num/univer
+· 공식 문서: https://docs.univer.ai/
+· 무료·유료 기능 비교: https://univer.ai/compare/</p></div>
+<div class="foot">LIEN · 당신에게 꼭 필요한 AI 소식과 꿀팁<br><a href="https://www.instagram.com/ai_lien_news/">@ai_lien_news</a></div></div></body></html>
