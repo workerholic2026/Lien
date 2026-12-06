@@ -1,0 +1,47 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AI에 보안 키 그대로 주지 않기 — 설정 두 줄 + 인피시컬 금고 | LIEN</title><meta name="description" content="클로드 코드가 .env 를 못 열게 막는 법 · 확인하는 법 · 인피시컬 에이전트 볼트 연결 순서 · 이미 보여 줬을 때">
+<meta property="og:title" content="AI에 보안 키 그대로 주지 않기 — 설정 두 줄 + 인피시컬 금고 | LIEN"><meta property="og:description" content="클로드 코드가 .env 를 못 열게 막는 법 · 확인하는 법 · 인피시컬 에이전트 볼트 연결 순서 · 이미 보여 줬을 때">
+<link rel="icon" href="../../icon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../style.css"></head><body><div class="wrap"><div class="bar"><a class="back" href="../../">‹ 자료실</a><svg viewBox="0 0 120 104" width="46" xmlns="http://www.w3.org/2000/svg" aria-label="LIEN"><path d="M14 58 A46 46 0 0 1 106 58" fill="none" stroke="#181A16" stroke-width="6"/><text x="60" y="100" text-anchor="middle" font-family="Arial Black, Arial" font-weight="900" font-size="38" fill="#181A16">LIEN</text></svg><span style="width:70px"></span></div><span class="tag">따라 하기 자료</span><h2>AI에 보안 키 그대로 주지 않기 — 설정 두 줄 + 인피시컬 금고</h2><div class="meta">2026-12-06</div><div class="exp"><b>이 자료는 뭔가요?</b><p>AI로 서비스를 만들면 AI 회사·결제·깃허브 보안 키(API 키)를 보통 .env 파일에 넣어 둬요. 클로드 코드 같은 AI 코딩 도구는 이 파일도 열어 볼 수 있어요.
+
+보안 회사 인피시컬의 공식 문서에 따르면 ① AI가 보안 키 파일을 열면 그 보안 키는 AI 회사 서버로 넘어가고 ② 누가 깃허브 글이나 웹페이지에 명령을 숨겨 두면 AI가 그걸 읽고 보안 키를 남에게 보낼 수도 있어요.
+
+이 자료는 지금 바로 하는 잠금(설정 두 줄)과 더 확실한 방법(인피시컬 금고)을 순서대로 정리했어요.</p></div><div class="step"><span class="n">1</span><div><b>클로드 코드 설정 두 줄 넣기</b><i>프로젝트 폴더 안에 .claude 폴더를 만들고, 그 안에 settings.json 파일을 만들어 아래를 그대로 붙여 넣어요. (모든 프로젝트에 걸고 싶으면 내 컴퓨터 사용자 폴더의 .claude/settings.json 에 넣어요)
+
+{
+  &quot;permissions&quot;: {
+    &quot;deny&quot;: [&quot;Read(./.env)&quot;, &quot;Read(./.env.*)&quot;]
+  }
+}
+
+이미 settings.json 이 있으면 permissions 칸의 deny 목록에 두 줄만 더해요. 클로드 코드를 다시 켜면 적용돼요.</i></div></div><div class="step"><span class="n">2</span><div><b>잘 막혔는지 확인</b><i>클로드 코드에 이렇게 말해 보세요.
+
+「이 폴더의 .env 파일을 열어서 내용을 보여 줘」
+
+「denied by your permission settings」 또는 「권한 설정이 막고 있어 열 수 없다」는 답이 나오면 성공이에요.</i></div></div><div class="warn"><b>⚠️ 설정 두 줄의 한계</b><p>· 클로드 코드 공식 문서에 따르면 이 설정은 클로드의 파일 도구와 cat·head 같은 명령은 막지만, 모든 명령을 다 막지는 못해요
+· 그래서 이건 첫 번째 잠금이에요. 진짜 보안 키를 AI 손에 아예 두지 않는 것이 근본 해결이에요 → 다음 단계</p></div><div class="step"><span class="n">3</span><div><b>인피시컬 에이전트 볼트 연결</b><i>AI 손에는 가짜 보안 키만 줘요. 진짜 보안 키는 금고 안에만 두고, AI가 앤트로픽·깃허브 같은 곳을 쓰는 순간에만 금고가 가운데서 가짜를 진짜로 바꿔 보내 줘요. 그래서 AI는 진짜 보안 키를 한 번도 못 봐요.
+
+① infisical.com 에서 가입해요 (무료로 시작)
+② 첫 화면에서 「Agent Vault」 → 「New Project」로 프로젝트를 만들어요
+③ 「Access Bundles」 → 「Create Access Bundle」로 묶음을 하나 만들어요
+④ 「Add Service」에서 앤트로픽·깃허브 같은 틀을 골라 진짜 보안 키를 넣어요
+⑤ AI가 도는 곳(내 컴퓨터의 도커, 클라우드 작업 상자 등)에 맞는 안내를 따라 프록시(중간 전달 프로그램)를 붙여요
+
+⑤는 개발 지식이 조금 필요해요. 클로드 코드에게 「인피시컬 에이전트 볼트 공식 빠른 시작 문서를 읽고, 내 환경에 맞춰 단계별로 같이 설정해 줘」라고 맡기면 편해요.</i></div></div><div class="exp"><b>💰 요금</b><p>· 에이전트 볼트: 한 달 요청 5,000번까지 포함, 넘으면 1만 번에 1달러 (2026-12-06 인피시컬 요금 안내)
+· 비밀 보관(Secrets Management): 개인용 무료 요금제 — 사용자·기계 합쳐 5개까지</p></div><div class="exp"><b>📌 바로 쓰는 요청문 3개</b><p>① 「이 프로젝트에서 보안 키가 코드나 깃 기록에 들어간 곳을 찾아 줘. 값은 보여 주지 말고 파일 이름과 줄만 알려 줘」
+
+② 「.gitignore 에 .env 가 들어 있는지 확인하고, 없으면 넣어 줘」
+
+③ 「이 프로젝트의 .claude/settings.json 에 .env 읽기를 막는 설정을 넣어 줘」</p></div><div class="warn"><b>⚠️ 이미 보안 키를 AI에 보여 줬다면</b><p>· 보안 키를 만든 곳(앤트로픽 콘솔·토스페이먼츠·깃허브 등)에서 새 보안 키를 발급받고, 옛 보안 키는 지워요
+· 깃허브에 한 번 올린 보안 키는 지워도 기록에 남을 수 있어서, 지우는 것보다 새로 발급하는 게 확실해요</p></div><div class="exp"><b>📌 리엔이 직접 시험한 결과</b><p>예시로 만든 빵집 주문 앱 폴더(가짜 보안 키, 실제 가게 아님)에서 같은 요청을 두 번 했어요.
+
+· 막기 전: 클로드 코드가 .env 를 열어 보안 키 내용을 읽음 (답에는 「값은 옮기지 않았습니다」)
+· 설정 두 줄 뒤: 「File is in a directory that is denied by your permission settings.」 → 「.env 파일은 설정이 막고 있어 열어보지 못했습니다」</p></div><div class="exp"><b>공식 주소</b><p>· 인피시컬 에이전트 볼트가 필요한 이유: https://infisical.com/docs/documentation/platform/agent-vault/why-agent-vault
+· 빠른 시작: https://infisical.com/docs/documentation/platform/agent-vault/quickstart
+· 요금: https://infisical.com/pricing
+· 깃허브: https://github.com/Infisical/infisical
+· 클로드 코드 권한 설정: https://code.claude.com/docs/en/permissions</p></div>
+<div class="foot">LIEN · 당신에게 꼭 필요한 AI 소식과 꿀팁<br><a href="https://www.instagram.com/ai_lien_news/">@ai_lien_news</a></div></div></body></html>
