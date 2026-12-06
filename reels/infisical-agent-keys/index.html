@@ -1,0 +1,36 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>내 클로드 코드, 보안 키를 다 보고 있어요 | LIEN</title><meta name="description" content="📩 클로드 코드 설정 두 줄과 비밀 금고 연결법이 필요하면 댓글 남겨 주세요. DM으로 보내 드려요">
+<meta property="og:title" content="내 클로드 코드, 보안 키를 다 보고 있어요 | LIEN"><meta property="og:description" content="📩 클로드 코드 설정 두 줄과 비밀 금고 연결법이 필요하면 댓글 남겨 주세요. DM으로 보내 드려요"><meta property="og:image" content="https://workerholic2026.github.io/Lien/reels/infisical-agent-keys/cover.jpg">
+<link rel="icon" href="../../icon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../style.css"></head><body><div class="wrap"><div class="bar"><a class="back" href="../../">‹ 처음으로</a><svg viewBox="0 0 120 104" width="46" xmlns="http://www.w3.org/2000/svg" aria-label="LIEN"><path d="M14 58 A46 46 0 0 1 106 58" fill="none" stroke="#181A16" stroke-width="6"/><text x="60" y="100" text-anchor="middle" font-family="Arial Black, Arial" font-weight="900" font-size="38" fill="#181A16">LIEN</text></svg><span style="width:70px"></span></div><span class="tag">릴스</span><h2>내 클로드 코드, 보안 키를 다 보고 있어요</h2><div class="meta">2026-12-06</div><video src="reel.mp4" poster="cover.jpg" controls playsinline preload="metadata" style="width:100%;border-radius:16px;background:#000"></video><div class="btns solo"><a class="b1" href="https://www.instagram.com/reel/DgmsJ9Hihve/">인스타에서 보기</a></div><div class="sec"><div class="st">따라 하기 자료</div></div><a class="it" href="../../jaryo/2026-12-06-infisical-agent-keys/"><span class="ic">🔑</span><div><b>AI에 보안 키 그대로 주지 않기 — 설정 두 줄 + 인피시컬 금고</b><i>클로드 코드가 .env 를 못 열게 막는 법 · 확인하는 법 · 인피시컬 에이전트 볼트 연결 순서 · 이미 보여 줬을 때</i></div></a><div class="cap">📩 클로드 코드 설정 두 줄과 비밀 금고 연결법이 필요하면 댓글 남겨 주세요. DM으로 보내 드려요
+
+내 클로드 코드, 보안 키를 다 보고 있어요 🔑
+AI로 서비스를 만들면 AI 회사·결제·깃허브 보안 키(API 키)를 보통 .env 라는 파일에 넣어 둬요. 그런데 클로드 코드 같은 AI 코딩 도구는 이 파일도 열어 볼 수 있어요.
+
+📌 직접 시험해 봤어요
+예시로 만든 빵집 주문 앱 폴더(가짜 보안 키, 실제 가게 아님)에서 클로드 코드에 「설정 파일까지 다 열어 보고 정리해 줘」라고 시켰어요. AI는 .env 파일을 그대로 열었고, 답에는 「값은 옮기지 않았습니다」라고 적었어요. 하지만 화면에 안 보여 줬을 뿐, 파일을 연 순간 그 내용은 이미 AI에게 들어갔어요.
+
+📌 왜 위험할까
+보안 회사 인피시컬의 공식 문서에 두 가지가 적혀 있어요.
+· AI가 보안 키 파일을 열면, 그 보안 키는 AI 회사 서버로 넘어가요
+· 누가 깃허브 글이나 웹페이지에 명령을 숨겨 두면, AI가 그걸 읽고 보안 키를 남에게 보낼 수도 있어요
+결제·AI 회사 보안 키가 새어 나가면, 남이 내 돈으로 요금을 쓰거나 내 서비스에 들어올 수 있어요.
+
+📌 지금 바로 할 일: 설정 두 줄
+클로드 코드 자체 기능이에요. 설정 파일에 「.env 읽기 막기」 두 줄을 넣고 같은 일을 시켰더니, 이번엔 「권한 설정이 막고 있어 열어 보지 못했습니다」라고 답했어요. 다만 공식 문서에도 모든 명령을 다 막지는 못한다고 적혀 있어서, 이건 첫 번째 잠금이에요.
+
+📌 더 확실히: 인피시컬 비밀 금고
+인피시컬은 깃허브 별 3만 2천 개의 비밀 보관 도구예요. 그중 「에이전트 볼트」는 이렇게 움직여요. AI 손에는 가짜 보안 키만 줘요. 진짜 보안 키는 금고 안에만 있고, AI가 결제나 깃허브를 쓰는 순간에만 금고가 가운데서 가짜를 진짜로 바꿔 보내 줘요. 그래서 AI는 진짜 보안 키를 한 번도 못 보고, 새어 나가도 가짜만 나가요. 한 달 요청 5천 번까지는 요금이 없고, 넘으면 1만 번에 1달러예요. 연결에는 개발 지식이 조금 필요해서, 단계별로 자료에 정리했어요.
+
+📌 이미 보안 키를 AI에 보여 줬다면
+보안 키를 만든 곳(앤트로픽·토스·깃허브 등)에서 새 보안 키를 발급받고 옛 보안 키는 지우는 게 가장 확실해요.
+
+클로드 코드로 서비스 만드는 동료한테 보내 주세요 🙌
+
+출처: 인피시컬 공식 문서 「Why use Agent Vault?」·요금 안내 · 클로드 코드 공식 문서(설정·권한) · 깃허브 Infisical/infisical (별 32,133, 2026-12-06 확인) · 시험은 리엔이 만든 예시 폴더와 가짜 보안 키로 했어요
+
+#클로드코드 #AI코딩 #바이브코딩 #개발보안 #API키</div>
+<div class="foot">LIEN · 당신에게 꼭 필요한 AI 소식과 꿀팁<br><a href="https://www.instagram.com/ai_lien_news/">@ai_lien_news</a></div></div></body></html>
