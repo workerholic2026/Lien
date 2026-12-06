@@ -1,0 +1,49 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AI로 만든 홈페이지 로딩 줄이기 — 크롬 도구 연결 한 줄 + 요청문 5개 | LIEN</title><meta name="description" content="클로드 코드·코덱스·커서에 크롬 개발자 도구 붙이는 법 · 바로 쓰는 요청문 · 주의할 점">
+<meta property="og:title" content="AI로 만든 홈페이지 로딩 줄이기 — 크롬 도구 연결 한 줄 + 요청문 5개 | LIEN"><meta property="og:description" content="클로드 코드·코덱스·커서에 크롬 개발자 도구 붙이는 법 · 바로 쓰는 요청문 · 주의할 점">
+<link rel="icon" href="../../icon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../style.css"></head><body><div class="wrap"><div class="bar"><a class="back" href="../../">‹ 자료실</a><svg viewBox="0 0 120 104" width="46" xmlns="http://www.w3.org/2000/svg" aria-label="LIEN"><path d="M14 58 A46 46 0 0 1 106 58" fill="none" stroke="#181A16" stroke-width="6"/><text x="60" y="100" text-anchor="middle" font-family="Arial Black, Arial" font-weight="900" font-size="38" fill="#181A16">LIEN</text></svg><span style="width:70px"></span></div><span class="tag">따라 하기 자료</span><h2>AI로 만든 홈페이지 로딩 줄이기 — 크롬 도구 연결 한 줄 + 요청문 5개</h2><div class="meta">2026-12-06</div><div class="exp"><b>이 자료는 뭔가요?</b><p>구글 크롬팀이 만든 무료 도구 「Chrome DevTools for agents」를 AI 코딩 도구에 붙이는 방법이에요.
+
+로딩이 길면 검색 노출에서 손해를 봐요. 구글은 첫 화면의 가장 큰 내용이 2.5초 안에 떠야 좋은 페이지로 보고, 검색 순위 시스템도 이런 페이지를 우대한다고 공식 문서에 적어 두었어요.
+
+이 도구를 붙이면 AI가 내가 만든 홈페이지를 크롬으로 직접 열어서 로딩 시간을 측정하고, 버튼을 눌러 보고, 오류 메시지를 읽은 다음 고쳐요. 지금까지 AI는 코드만 짜고 화면은 보지 못했어요.</p></div><div class="step"><span class="n">1</span><div><b>준비물</b><i>· 크롬(최신판)
+· 노드(Node.js) — nodejs.org 에서 「LTS」라고 적힌 것을 받아 설치해요
+· AI 코딩 도구 하나 (클로드 코드·코덱스·커서·제미나이 CLI·깃허브 코파일럿)</i></div></div><div class="step"><span class="n">2</span><div><b>클로드 코드에 붙이기</b><i>클로드 코드 대화창에 아래 두 줄을 차례로 입력해요.
+
+/plugin marketplace add ChromeDevTools/chrome-devtools-mcp
+/plugin install chrome-devtools-mcp@chrome-devtools-plugins
+
+도구와 사용법(스킬)이 한 번에 들어가요.</i></div></div><div class="step"><span class="n">3</span><div><b>코덱스·그 밖의 도구에 붙이기</b><i>코덱스는 터미널에 한 줄:
+
+codex mcp add chrome-devtools -- npx chrome-devtools-mcp@latest
+
+커서 같은 다른 도구는 설정의 MCP 칸에 아래를 넣어요.
+
+{&quot;mcpServers&quot;: {&quot;chrome-devtools&quot;: {&quot;command&quot;: &quot;npx&quot;, &quot;args&quot;: [&quot;-y&quot;, &quot;chrome-devtools-mcp@latest&quot;]}}}</i></div></div><div class="step"><span class="n">4</span><div><b>잘 붙었는지 확인</b><i>AI에게 이렇게 말해 보세요.
+
+「https://developer.chrome.com 속도를 측정해 줘」
+
+크롬이 열리고 속도 기록이 나오면 성공이에요.</i></div></div><div class="exp"><b>📌 바로 쓰는 요청문 5개</b><p>① 「내 홈페이지 주소를 휴대폰 크기로 열어서 첫 화면 뜨는 시간을 측정하고, 구글 기준 2.5초를 넘으면 가장 무거운 파일(사진 용량) 3개와 줄이는 순서를 알려 줘」
+
+② 「회원가입 페이지에서 칸을 다 채우고 가입 버튼을 눌러 봐. 오류가 나면 콘솔 메시지와 원인을 찾아서 고쳐 줘」
+
+③ 「휴대폰 크기(가로 412)로 모든 페이지를 열어서 글자나 사진이 화면 밖으로 넘치는 곳을 찾아 고쳐 줘」
+
+④ 「방금 고친 기능이 실제 브라우저에서 잘 되는지 직접 눌러 보고 화면을 찍어 보여 줘」
+
+⑤ 「사진이 안 뜨는 곳이 있어. 네트워크 요청을 보고 무엇이 실패했는지 찾아 줘」</p></div><div class="exp"><b>📌 리엔이 직접 측정한 결과</b><p>예시로 만든 빵집 홈페이지(실제 가게 아님)를 휴대폰 크기·보통 4G 속도로 측정했어요.
+
+· 첫 화면 뜨는 시간 6.1초 (구글 기준 2.5초의 두 배 넘음)
+· 도구가 짚은 범인: 사진 한 장 용량 5.8메가
+· 사진 용량을 24킬로바이트(200분의 1)로 줄인 뒤 같은 조건에서 0.4초
+
+로딩 시간은 내려받는 파일 용량이 좌우하고, 그중 가장 무거운 게 보통 사진이에요.</p></div><div class="warn"><b>⚠️ 알아 두세요</b><p>· AI가 크롬 안 내용을 보고 바꿀 수 있어요. 로그인된 개인 정보·결제 화면이 열린 창에서는 쓰지 마세요
+· 구글이 사용 통계를 모으는 게 기본으로 켜져 있어요. 끄려면 설정 args 에 &quot;--no-usage-statistics&quot; 를 더해요
+· 속도 측정은 주소를 구글의 실제 사용자 속도 자료와 비교하려고 보낼 수 있어요. 끄려면 &quot;--no-performance-crux&quot;
+· 공식으로는 구글 크롬에서만 보장해요</p></div><div class="exp"><b>공식 주소</b><p>· 구글 검색 센터(로딩 기준): https://developers.google.com/search/docs/appearance/core-web-vitals?hl=ko
+· 깃허브: https://github.com/ChromeDevTools/chrome-devtools-mcp
+· 크롬 개발자 블로그: https://developer.chrome.com/blog/chrome-devtools-mcp</p></div>
+<div class="foot">LIEN · 당신에게 꼭 필요한 AI 소식과 꿀팁<br><a href="https://www.instagram.com/ai_lien_news/">@ai_lien_news</a></div></div></body></html>
