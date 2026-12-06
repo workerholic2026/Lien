@@ -1,0 +1,42 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AI로 만든 당신의 홈페이지, 노출이 안 되는 이유 | LIEN</title><meta name="description" content="📩 크롬 개발자 도구 연결 한 줄과 바로 쓰는 요청문 5개가 필요하면 댓글 남겨 주세요. DM으로 보내 드려요">
+<meta property="og:title" content="AI로 만든 당신의 홈페이지, 노출이 안 되는 이유 | LIEN"><meta property="og:description" content="📩 크롬 개발자 도구 연결 한 줄과 바로 쓰는 요청문 5개가 필요하면 댓글 남겨 주세요. DM으로 보내 드려요"><meta property="og:image" content="https://workerholic2026.github.io/Lien/reels/chrome-devtools-agents/cover.jpg">
+<link rel="icon" href="../../icon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../style.css"></head><body><div class="wrap"><div class="bar"><a class="back" href="../../">‹ 처음으로</a><svg viewBox="0 0 120 104" width="46" xmlns="http://www.w3.org/2000/svg" aria-label="LIEN"><path d="M14 58 A46 46 0 0 1 106 58" fill="none" stroke="#181A16" stroke-width="6"/><text x="60" y="100" text-anchor="middle" font-family="Arial Black, Arial" font-weight="900" font-size="38" fill="#181A16">LIEN</text></svg><span style="width:70px"></span></div><span class="tag">릴스</span><h2>AI로 만든 당신의 홈페이지, 노출이 안 되는 이유</h2><div class="meta">2026-12-06</div><video src="reel.mp4" poster="cover.jpg" controls playsinline preload="metadata" style="width:100%;border-radius:16px;background:#000"></video><div class="btns solo"><a class="b1" href="https://www.instagram.com/reel/DgmQPbTJ73l/">인스타에서 보기</a></div><div class="sec"><div class="st">따라 하기 자료</div></div><a class="it" href="../../jaryo/2026-12-06-chrome-devtools-agents/"><span class="ic">🔍</span><div><b>AI로 만든 홈페이지 로딩 줄이기 — 크롬 도구 연결 한 줄 + 요청문 5개</b><i>클로드 코드·코덱스·커서에 크롬 개발자 도구 붙이는 법 · 바로 쓰는 요청문 · 주의할 점</i></div></a><div class="cap">📩 크롬 개발자 도구 연결 한 줄과 바로 쓰는 요청문 5개가 필요하면 댓글 남겨 주세요. DM으로 보내 드려요
+
+AI로 만든 당신의 홈페이지, 노출이 안 되는 이유 👀
+클로드 코드나 코덱스로 홈페이지를 만들면 코드는 금방 나와요. 그런데 로딩이 길면 검색에서 손해를 봐요. 구글은 첫 화면의 가장 큰 내용이 2.5초 안에 떠야 좋은 페이지로 보고, 검색 순위 시스템도 이런 페이지를 우대한다고 공식 문서에 적어 두었어요.
+
+📌 왜 AI는 이걸 놓칠까
+AI는 코드만 짜고, 자기가 만든 화면을 실제로 열어 보지 않아요. 그래서 휴대폰 화면에 비해 몇십 배 무거운 사진을 그대로 올려 둬도 알 수가 없어요. 구글 크롬팀도 이걸 「눈을 가린 채 코딩하는 셈」이라고 표현했어요.
+
+📌 그래서 나온 도구
+구글 크롬팀이 만든 「Chrome DevTools for agents」예요. AI 코딩 도구가 크롬을 직접 열고, 로딩 속도를 측정하고, 버튼을 눌러 보고, 오류 메시지를 읽게 해 줘요. 무료로 공개돼 있고 깃허브 별이 6만 1천 개가 넘어요.
+
+📌 직접 붙여 봤어요
+예시로 만든 빵집 홈페이지(실제 가게 아님)를 휴대폰 크기, 보통 4G 속도로 측정해 봤어요.
+· 첫 화면 뜨는 시간 6.1초 — 구글 기준 2.5초의 두 배가 넘어요
+· 도구가 짚은 범인: 사진 한 장 용량이 5.8메가
+· 사진 용량을 24킬로바이트로, 200분의 1로 줄였더니 같은 조건에서 0.4초
+핵심은 용량이에요. 홈페이지 로딩 시간은 내려받아야 하는 파일 용량이 좌우하고, 그중 가장 무거운 게 보통 사진이에요.
+
+📌 이런 것도 시킬 수 있어요
+· 「홈페이지가 느려」 — 로딩 시간을 측정하고 무엇부터 줄일지 알려 줘요
+· 「버튼이 안 눌려」 — 직접 눌러 보고 오류 메시지를 찾아요
+· 「휴대폰에서 화면이 깨져」 — 휴대폰 크기로 열어 넘치는 곳을 찾아요
+
+📌 알아 둘 것
+· 클로드 코드, 코덱스, 커서, 제미나이 CLI, 깃허브 코파일럿 같은 AI 코딩 도구에 붙어요
+· 내 컴퓨터에서 도는 무료 프로그램이라 한국에서도 똑같이 써요. 크롬과 노드(Node.js)가 깔려 있어야 해요
+· 로딩 속도는 검색 순위를 정하는 여러 기준 중 하나예요. 내용이 좋아야 하는 건 그대로예요
+· AI가 크롬 안 내용을 볼 수 있으니, 로그인된 개인 정보가 열린 창에서는 쓰지 마세요
+
+AI로 홈페이지 만드는 친구, 홈페이지를 맡겨 둔 사장님한테 보내 주세요 🙌
+
+출처: 구글 검색 센터 「Core Web Vitals 및 Google 검색결과 이해하기」 · 크롬 개발자 블로그 「Chrome DevTools (MCP) for your AI agent」(2025-09-23) · 깃허브 ChromeDevTools/chrome-devtools-mcp (별 61,044, 2026-12-06 확인) · 측정은 리엔이 만든 예시 페이지
+
+#홈페이지제작 #클로드코드 #AI코딩 #검색노출 #바이브코딩</div>
+<div class="foot">LIEN · 당신에게 꼭 필요한 AI 소식과 꿀팁<br><a href="https://www.instagram.com/ai_lien_news/">@ai_lien_news</a></div></div></body></html>
