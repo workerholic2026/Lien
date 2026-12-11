@@ -1,0 +1,22 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>context-mode — 클로드 코드가 덜 까먹게 하는 무료 플러그인 설치·확인법 | LIEN</title><meta name="description" content="무엇인지 · 설치 순서 · 효과 확인 · 언제 효과 큰지 · 알아 둘 점">
+<meta property="og:title" content="context-mode — 클로드 코드가 덜 까먹게 하는 무료 플러그인 설치·확인법 | LIEN"><meta property="og:description" content="무엇인지 · 설치 순서 · 효과 확인 · 언제 효과 큰지 · 알아 둘 점">
+<link rel="icon" href="../../icon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../style.css"></head><body><div class="wrap"><div class="bar"><a class="back" href="../../">‹ 자료실</a><svg viewBox="0 0 120 104" width="46" xmlns="http://www.w3.org/2000/svg" aria-label="LIEN"><path d="M14 58 A46 46 0 0 1 106 58" fill="none" stroke="#181A16" stroke-width="6"/><text x="60" y="100" text-anchor="middle" font-family="Arial Black, Arial" font-weight="900" font-size="38" fill="#181A16">LIEN</text></svg><span style="width:70px"></span></div><span class="tag">따라 하기 자료</span><h2>context-mode — 클로드 코드가 덜 까먹게 하는 무료 플러그인 설치·확인법</h2><div class="meta">2026-12-11</div><div class="exp"><b>이 자료는 뭔가요?</b><p>클로드 코드가 긴 작업 중에 앞 내용을 까먹는 이유와, 그걸 줄여 주는 무료 플러그인 context-mode 를 설치하고 효과를 확인하는 순서를 정리했어요. 깃허브 소개 글(v2.2.12)과 클로드 코드 공식 문서, 리엔이 12-11 직접 시험한 결과를 바탕으로 했어요.</p></div><div class="exp"><b>📌 핵심 한 줄</b><p>클로드 코드는 읽은 파일·실행 결과를 전부 대화 창에 쌓고, 꽉 차면 이전 기록을 요약해 버려요. context-mode 는 긴 결과를 내 컴퓨터에 따로 두고 필요한 부분만 대화에 올려서, 대화 창이 천천히 차게 해 줘요.</p></div><div class="exp"><b>📌 리엔 직접 시험 (12-11)</b><p>· 같은 설명서 파일(약 5만 자)을 「읽고 세 줄로 정리해 줘」
+· 플러그인 없이: 54,424바이트가 통째로 대화에 올라감 · 비용 0.18달러
+· 넣고: 「너무 길다」고 막고 필요한 부분만 꺼냄 — 10,793바이트 · 비용 0.12달러
+· 정리 결과는 같았어요
+· 데이터 계산(사진 5,000개 목록) 질문은 차이 없음 — 클로드가 스스로 짧은 코드로 처리</p></div><div class="step"><span class="n">1</span><div><b>준비물 확인</b><i>Node 24.15.0 이상이 있어야 해요(터미널에 node --version). 윈도우는 Git for Windows 도 깔려 있어야 해요</i></div></div><div class="step"><span class="n">2</span><div><b>클로드 코드에 설치</b><i>터미널에서 아래 두 줄을 차례로 입력해요</i></div></div><div class="q"><div class="qt">설치 명령 두 줄</div><div class="qb">claude plugin marketplace add mksglu/context-mode
+claude plugin install context-mode@context-mode</div><button class="cp" onclick="navigator.clipboard.writeText(this.previousElementSibling.textContent);this.textContent='복사됨'">복사</button></div><div class="step"><span class="n">3</span><div><b>다시 켜고 점검</b><i>클로드 코드를 껐다 켠 뒤 /ctx-doctor 를 입력해요. 항목마다 PASS 가 나오면 잘 된 거예요. 아니면 고치는 명령이 같이 나와요</i></div></div><div class="step"><span class="n">4</span><div><b>효과 확인</b><i>긴 파일을 읽히거나 긴 기록을 보게 한 다음 /ctx-stats 를 입력하면 「얼마가 대화에 안 올라갔는지」가 숫자와 막대로 나와요</i></div></div><div class="q"><div class="qt">처음 시켜 볼 말</div><div class="qb">이 폴더의 README.md(또는 긴 로그 파일)를 읽고, 꼭 알아야 할 것 세 줄로 정리해 줘.</div><button class="cp" onclick="navigator.clipboard.writeText(this.previousElementSibling.textContent);this.textContent='복사됨'">복사</button></div><div class="exp"><b>📌 효과가 큰 일</b><p>· 긴 설명서·문서 읽기
+· 테스트·설치처럼 긴 실행 기록 보기
+· 웹페이지 통째로 읽기
+짧은 질문·간단한 계산은 차이가 거의 없어요</p></div><div class="warn"><b>⚠️ 알아 둘 점</b><p>· 클로드 공식 도구가 아니라 개인 개발자(Mert Koseoglu)가 만든 플러그인이에요
+· 플러그인은 무료(Elastic License 2.0)예요. 「게이트웨이」는 같은 개발자의 별도 유료 서비스라 설치하지 않아도 돼요
+· 플러그인이 대신 돌리는 코드는 내 권한으로 실행돼요. 클로드 코드의 권한 확인 창은 켜 두세요
+· 빼고 싶으면 claude plugin marketplace remove context-mode</p></div><div class="exp"><b>출처</b><p>· 깃허브 mksglu/context-mode 소개 글(v2.2.12, 2026-12-10)
+· 클로드 코드 공식 문서 「비용 관리」 한국어판(2026-12-11 확인)
+· 리엔 직접 시험 2026-12-11(클로드 코드 소넷)</p></div>
+<div class="foot">LIEN · 당신에게 꼭 필요한 AI 소식과 꿀팁<br><a href="https://www.instagram.com/ai_lien_news/">@ai_lien_news</a></div></div></body></html>
