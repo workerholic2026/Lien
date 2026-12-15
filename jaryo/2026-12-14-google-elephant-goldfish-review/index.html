@@ -1,0 +1,22 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>나와 AI가 세운 계획서, 구멍 찾기 — 코끼리·금붕어 검토 방법 설치와 요청문 | LIEN</title><meta name="description" content="AI랑 짠 계획을 「대화를 모르는 AI」에게 검사받는 법. 설치 없이 쓰는 요청문 포함">
+<meta property="og:title" content="나와 AI가 세운 계획서, 구멍 찾기 — 코끼리·금붕어 검토 방법 설치와 요청문 | LIEN"><meta property="og:description" content="AI랑 짠 계획을 「대화를 모르는 AI」에게 검사받는 법. 설치 없이 쓰는 요청문 포함">
+<link rel="icon" href="../../icon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../style.css"></head><body><div class="wrap"><div class="bar"><a class="back" href="../../">‹ 자료실</a><svg viewBox="0 0 120 104" width="46" xmlns="http://www.w3.org/2000/svg" aria-label="LIEN"><path d="M14 58 A46 46 0 0 1 106 58" fill="none" stroke="#181A16" stroke-width="6"/><text x="60" y="100" text-anchor="middle" font-family="Arial Black, Arial" font-weight="900" font-size="38" fill="#181A16">LIEN</text></svg><span style="width:70px"></span></div><span class="tag">따라 하기 자료</span><h2>나와 AI가 세운 계획서, 구멍 찾기 — 코끼리·금붕어 검토 방법 설치와 요청문</h2><div class="meta">2026-12-14</div><div class="exp"><b>이 자료는 뭔가요?</b><p>구글 깃허브에 올라온 「코끼리·금붕어 검토 방법(Elephant-Goldfish Model)」 정리예요. 나와 오래 이야기한 AI(코끼리)는 다 안다고 생각해서 당연한 걸 계획서에 안 적어요. 그래서 앞 대화를 모르는 AI(금붕어) 여러 명에게 계획서만 읽혀 빈 곳·숨은 전제·막힐 곳을 찾게 해요. 고칠지 말지는 내가 정해요.</p></div><div class="step"><span class="n">1</span><div><b>설치 없이 바로 — 새 대화 하나 열기</b><i>클로드든 챗GPT든 「새 대화」를 열어요. 앞 대화를 모르는 게 핵심이라, 계획서를 같이 쓴 그 창에서 하면 안 돼요. 아래 요청문 끝에 계획서를 붙여 넣으세요.</i></div></div><div class="q"><div class="qt">📋 새 눈 검토 요청문</div><div class="qb">아래 계획서를 처음 읽는 사람이라고 생각하고 검토해 줘. 우리가 앞에서 나눈 대화는 모른다고 치고, 계획서에 적힌 글만 봐.
+1) 읽는 사람이 바로 물어볼 질문 10개
+2) 적혀 있지 않은데 당연하다고 넘긴 것(숨은 전제)
+3) 실제로 해 보면 막힐 곳
+각각 계획서의 어느 문장 때문인지 같이 적어 줘. 고친 계획서는 아직 쓰지 마.
+
+[여기에 계획서 붙여 넣기]</div><button class="cp" onclick="navigator.clipboard.writeText(this.previousElementSibling.textContent);this.textContent='복사됨'">복사</button></div><div class="step"><span class="n">2</span><div><b>제대로 쓰려면 — 플러그인 설치</b><i>클로드 코워크: 플러그인 화면에서 마켓(목록) 추가에 google/elephant-goldfish-model 을 넣어요. 챗GPT·코덱스 데스크톱: 공식 플러그인 페이지에서 설치(데스크톱만). 클로드 코드는 아래 두 줄을 넣고 새 대화를 시작해요.</i></div></div><div class="q"><div class="qt">클로드 코드 설치 두 줄 (공식)</div><div class="qb">claude plugin marketplace add google/elephant-goldfish-model
+claude plugin install egm@egm</div><button class="cp" onclick="navigator.clipboard.writeText(this.previousElementSibling.textContent);this.textContent='복사됨'">복사</button></div><div class="step"><span class="n">3</span><div><b>쓰는 순서</b><i>/egm 다음에 하고 싶은 일을 쓰면 알아서 순서를 골라요. 직접 고르려면 생각 다듬기(egm-brainstorm) → 계획서 쓰기(egm-draft) → 새 눈 검토(egm-review) 순서예요. 검토는 단계마다 보고서 파일을 남기고, 다음 단계로 갈지 내가 정해요.</i></div></div><div class="q"><div class="qt">이미 있는 계획서 검토 (클로드 코드)</div><div class="qb">/egm:egm-review 계획서파일.md</div><button class="cp" onclick="navigator.clipboard.writeText(this.previousElementSibling.textContent);this.textContent='복사됨'">복사</button></div><div class="warn"><b>⚠️ 알아 둘 것</b><p>· 구글 깃허브(google)에 올라와 있고 저작권도 구글이지만, 설명서에 「구글이 공식 지원하는 제품은 아니다」라고 적혀 있어요
+· 끝까지 시험을 마친 곳은 클로드 코드·코덱스·안티그래비티예요. 클로드 코워크·챗GPT 는 설치는 되지만 검토 과정 확인이 아직 남아 있어요
+· 검토 AI 여러 명이 돌아서 한 번에 쓰는 양(한도)이 꽤 나가요
+· 코드 검사나 시험을 대신하지는 않는다고 공식 설명서에 적혀 있어요
+· 리엔은 직접 설치해 보지 않았어요. 공식 설명서·사이트 내용으로 정리했어요</p></div><div class="exp"><b>출처</b><p>· 깃허브 google/elephant-goldfish-model 설명서·설치 안내서 (2026-12-14 기준, v0.2.0)
+· 공식 사이트 egm.dev · 공식 소개 영상
+· 실제 검토 보고서 n3wth/egm-dashboard (고칠 곳 11개)</p></div>
+<div class="foot">LIEN · 당신에게 꼭 필요한 AI 소식과 꿀팁<br><a href="https://www.instagram.com/ai_lien_news/">@ai_lien_news</a></div></div></body></html>
