@@ -42,3 +42,41 @@ h2{font-size:26px;line-height:1.3;font-weight:900;margin:10px 0 6px} .meta{font-
 .kakao{margin-top:22px;background:#FEE500;border-radius:16px;padding:15px 16px;display:flex;justify-content:space-between;align-items:center;gap:10px}
 .kakao b{font-size:14px;color:#3A1D1D} .kakao a{font-size:14px;font-weight:800;background:#3A1D1D;color:#FEE500;padding:10px 13px;border-radius:999px;white-space:nowrap}
 .foot{text-align:center;color:#999;font-size:12px;margin-top:36px}
+
+.jr{word-break:keep-all;overflow-wrap:anywhere;font-size:16px;line-height:1.7}
+.jr .hd{background:#A3B18A;border-radius:22px;padding:24px 20px 20px;margin-top:6px}
+.jr .hd .k{font-size:13px;font-weight:800;color:#2F3826}
+.jr .hd h1{font-size:28px;line-height:1.32;font-weight:900;letter-spacing:-.02em;margin:8px 0 14px;white-space:pre-line;text-wrap:balance}
+.jr .chips{display:flex;flex-wrap:wrap;gap:6px} .jr .chips span{font-size:13px;font-weight:700;background:rgba(255,255,255,.72);padding:4px 11px;border-radius:999px} .jr .chips .w{background:#FFF0BF;color:#6B4E04}
+.jr .when{font-size:13px;color:#6F6F68;padding:10px 4px 0} .jr .when a{text-decoration:underline}
+.jr .card{background:#fff;border-radius:20px;padding:22px 16px 20px;margin-top:14px;scroll-margin-top:66px}
+.jr h2{font-size:22px;line-height:1.35;font-weight:900;letter-spacing:-.02em;margin:0 0 8px}
+.jr .no{display:inline-block;font-size:12.5px;font-weight:800;color:#4B5739;background:#E6EBDC;border-radius:999px;padding:3px 11px;margin-bottom:8px}
+.jr p{color:#3E4138;white-space:pre-line} .jr p b,.jr li b{color:#181A16;font-weight:800}
+.jr code{font-family:ui-monospace,Menlo,Consolas,'Noto Sans KR',monospace;font-size:.88em;background:#F0F1EA;border-radius:5px;padding:1px 5px}
+.jr figure{margin:12px 0 4px} .jr figure img{display:block;width:100%;height:auto;border-radius:12px;border:1px solid #E3E4DA;background:#F4F4EE}
+.jr figcaption{font-size:13.5px;line-height:1.55;color:#6F6F68;margin-top:7px}
+.jr .need{display:flex;gap:13px;align-items:center;background:#FAF8F2;border-radius:14px;padding:13px 14px;margin-top:8px}
+.jr .need>span{font-size:22px;width:28px;text-align:center;flex:none} .jr .need b{display:block;font-size:15.5px;font-weight:800;line-height:1.45} .jr .need i{display:block;font-style:normal;font-size:14px;line-height:1.5;color:#6F6F68}
+.jr .pick{font-weight:800;color:#181A16;margin-top:16px}
+.jr .jump{position:sticky;top:0;z-index:5;display:flex;gap:7px;overflow-x:auto;background:#FAF8F2;margin:14px -16px 0;padding:10px 16px;scrollbar-width:none} .jr .jump::-webkit-scrollbar{display:none}
+.jr .jump a{flex:none;font-size:14px;font-weight:700;background:#fff;border:1px solid #DDE0D2;border-radius:999px;padding:7px 14px} .jr .jump+.card{margin-top:4px}
+.jr ol{list-style:none;counter-reset:s;margin-top:14px} .jr ol>li{counter-increment:s;position:relative;padding-left:38px;margin-bottom:18px;color:#3E4138}
+.jr ol>li::before{content:counter(s);position:absolute;left:0;top:1px;width:26px;height:26px;border-radius:50%;background:#5E6B4A;color:#fff;font-size:14px;font-weight:800;display:flex;align-items:center;justify-content:center}
+.jr li .wide{margin-left:-38px}
+.jr .ask{background:#EEF1E7;border-radius:14px;margin-top:10px;overflow:hidden} .jr .ask.c{background:#23261F}
+.jr .ask>div{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:9px 9px 9px 14px;border-bottom:1px solid rgba(94,107,74,.18)} .jr .ask>div b{font-size:13px;font-weight:800;color:#4B5739} .jr .ask.c>div{border-color:rgba(255,255,255,.12)} .jr .ask.c>div b{color:#C9D3B8}
+.jr .ask pre{font:inherit;font-size:15px;line-height:1.65;padding:12px 14px 14px;white-space:pre-wrap;color:#181A16} .jr .ask.c pre{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:13.5px;color:#F2F3EC;word-break:normal}
+.jr .copy{flex:none;font:inherit;font-size:14px;font-weight:800;border:0;cursor:pointer;background:#181A16;color:#fff;border-radius:10px;padding:8px 15px;min-height:38px} .jr .ask.c .copy{background:#A3B18A;color:#181A16} .jr .copy.done{background:#5E6B4A;color:#fff}
+.jr .mean{font-size:13.5px;line-height:1.55;color:#6F6F68;margin-top:7px}
+.jr .go{display:block;text-align:center;font-size:15.5px;font-weight:800;color:#fff;background:#181A16;border-radius:14px;padding:14px;margin-top:6px} .jr button.go{width:100%;border:1.5px solid #181A16;background:#fff;color:#181A16;font-family:inherit;cursor:pointer;margin-top:10px} .jr button.go.done{background:#E6EBDC}
+.jr .chk{display:flex;gap:11px;align-items:flex-start;padding:11px 0;border-bottom:1px solid #ECEDE4;cursor:pointer} .jr .chk input{flex:none;width:21px;height:21px;margin-top:3px;accent-color:#5E6B4A} .jr .chk input:checked+span{color:#9A9B92;text-decoration:line-through}
+.jr .tip{border-top:1px solid #ECEDE4;padding-top:16px;margin-top:18px} .jr .tip h3{font-size:17px;font-weight:800;margin-bottom:2px}
+.jr .fact{border-top:1px solid #ECEDE4;padding:13px 0} .jr .fact div{display:flex;flex-wrap:wrap;align-items:center;gap:7px;margin-bottom:3px} .jr .fact div b{font-size:15.5px;font-weight:800}
+.jr .src{font-size:12px;font-weight:800;border-radius:999px;padding:2px 9px;background:#E6EBDC;color:#4B5739} .jr .src.r{background:#FFF0BF;color:#6B4E04} .jr .src.u{background:#E9E6F3;color:#4A4270} .jr .fact time{font-size:12.5px;color:#7A7A72} .jr .fact p{font-size:15px}
+.jr .base{font-size:13.5px;line-height:1.6;color:#6F6F68;border-top:1px solid #ECEDE4;padding-top:12px}
+.jr details{border-top:1px solid #ECEDE4} .jr summary{list-style:none;cursor:pointer;font-weight:800;font-size:15.5px;padding:14px 30px 14px 0;position:relative} .jr summary::-webkit-details-marker{display:none} .jr summary::after{content:"+";position:absolute;right:6px;top:9px;font-size:22px;font-weight:400;color:#7A7A72} .jr details[open] summary::after{content:"–"} .jr details>div{padding:0 0 16px} .jr details p{font-size:15px}
+.jr .fol{background:#E6EBDC;border-radius:18px;padding:18px 16px;margin-top:14px} .jr .fol b{display:block;font-size:16px;font-weight:800;line-height:1.5} .jr .fol a{display:block;text-align:center;background:#181A16;color:#fff;font-weight:800;font-size:15.5px;border-radius:14px;padding:13px;margin-top:12px}
+.jr .own{font-size:12.5px;line-height:1.7;color:#7A7A72;padding:16px 4px 0} .jr .own a{text-decoration:underline}
+.jr .old{margin-top:14px} .jr .old .cp{cursor:pointer;font-family:inherit}
+.jr a:focus-visible,.jr button:focus-visible,.jr summary:focus-visible{outline:3px solid #5E6B4A;outline-offset:2px}

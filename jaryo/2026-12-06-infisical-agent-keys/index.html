@@ -5,7 +5,7 @@
 <link rel="icon" href="../../icon.svg">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;700;800;900&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../../style.css"></head><body><div class="wrap"><div class="bar"><a class="back" href="../../">‹ 자료실</a><svg viewBox="0 0 120 104" width="46" xmlns="http://www.w3.org/2000/svg" aria-label="LIEN"><path d="M14 58 A46 46 0 0 1 106 58" fill="none" stroke="#181A16" stroke-width="6"/><text x="60" y="100" text-anchor="middle" font-family="Arial Black, Arial" font-weight="900" font-size="38" fill="#181A16">LIEN</text></svg><span style="width:70px"></span></div><span class="tag">따라 하기 자료</span><h2>AI에 보안 키 그대로 주지 않기 — 설정 두 줄 + 인피시컬 금고</h2><div class="meta">2026-12-06</div><div class="exp"><b>이 자료는 뭔가요?</b><p>AI로 서비스를 만들면 AI 회사·결제·깃허브 보안 키(API 키)를 보통 .env 파일에 넣어 둬요. 클로드 코드 같은 AI 코딩 도구는 이 파일도 열어 볼 수 있어요.
+<link rel="stylesheet" href="../../style.css"></head><body><div class="wrap"><div class="bar"><a class="back" href="../../">‹ 자료실</a><svg viewBox="0 0 120 104" width="46" xmlns="http://www.w3.org/2000/svg" aria-label="LIEN"><path d="M14 58 A46 46 0 0 1 106 58" fill="none" stroke="#181A16" stroke-width="6"/><text x="60" y="100" text-anchor="middle" font-family="Arial Black, Arial" font-weight="900" font-size="38" fill="#181A16">LIEN</text></svg><span style="width:70px"></span></div><div class="jr"><header class="hd"><div class="k">📩 따라 하기 자료</div><h1>AI에 보안 키 그대로 주지 않기 — 설정 두 줄 + 인피시컬 금고</h1></header><div class="when">2026-12-06 정리</div><div class="old"><div class="exp"><b>이 자료는 뭔가요?</b><p>AI로 서비스를 만들면 AI 회사·결제·깃허브 보안 키(API 키)를 보통 .env 파일에 넣어 둬요. 클로드 코드 같은 AI 코딩 도구는 이 파일도 열어 볼 수 있어요.
 
 보안 회사 인피시컬의 공식 문서에 따르면 ① AI가 보안 키 파일을 열면 그 보안 키는 AI 회사 서버로 넘어가고 ② 누가 깃허브 글이나 웹페이지에 명령을 숨겨 두면 AI가 그걸 읽고 보안 키를 남에게 보낼 수도 있어요.
 
@@ -43,5 +43,10 @@
 · 빠른 시작: https://infisical.com/docs/documentation/platform/agent-vault/quickstart
 · 요금: https://infisical.com/pricing
 · 깃허브: https://github.com/Infisical/infisical
-· 클로드 코드 권한 설정: https://code.claude.com/docs/en/permissions</p></div>
+· 클로드 코드 권한 설정: https://code.claude.com/docs/en/permissions</p></div></div><div class="fol"><b>내 앱의 한도·보안·돈 사고를 막는 자료, 매일 하나씩 정리해 드려요</b><a href="https://www.instagram.com/ai_lien_news/">@ai_lien_news 팔로우하기</a></div></div><script>document.addEventListener('click',function(ev){var b=ev.target.closest('[data-copy],.old .cp');if(!b)return;
+var t=b.hasAttribute('data-copy')?b.getAttribute('data-copy'):b.previousElementSibling.textContent,o=b.textContent;
+function ok(){b.textContent='복사됐어요';b.classList.add('done');setTimeout(function(){b.textContent=o;b.classList.remove('done')},1800)}
+function old(){var a=document.createElement('textarea');a.value=t;a.setAttribute('readonly','');a.style.cssText='position:fixed;left:-9999px;top:0';document.body.appendChild(a);a.select();a.setSelectionRange(0,t.length);var k=false;try{k=document.execCommand('copy')}catch(x){}a.remove();if(k)ok();else{b.textContent='글을 길게 눌러 복사해 주세요';setTimeout(function(){b.textContent=o},2600)}}
+if(b.textContent==='복사됐어요')return;
+if(navigator.clipboard&&window.isSecureContext)navigator.clipboard.writeText(t).then(ok,old);else old()});</script>
 <div class="foot">LIEN · 당신에게 꼭 필요한 AI 소식과 꿀팁<br><a href="https://www.instagram.com/ai_lien_news/">@ai_lien_news</a></div></div></body></html>

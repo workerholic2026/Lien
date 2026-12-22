@@ -5,7 +5,7 @@
 <link rel="icon" href="../../icon.svg">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;700;800;900&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../../style.css"></head><body><div class="wrap"><div class="bar"><a class="back" href="../../">‹ 자료실</a><svg viewBox="0 0 120 104" width="46" xmlns="http://www.w3.org/2000/svg" aria-label="LIEN"><path d="M14 58 A46 46 0 0 1 106 58" fill="none" stroke="#181A16" stroke-width="6"/><text x="60" y="100" text-anchor="middle" font-family="Arial Black, Arial" font-weight="900" font-size="38" fill="#181A16">LIEN</text></svg><span style="width:70px"></span></div><span class="tag">따라 하기 자료</span><h2>AI가 세운 계획 고쳐서 돌려보내기 — 플래노테이터 설치 두 줄 · 처음 쓰는 순서</h2><div class="meta">2026-12-01</div><div class="exp"><b>이 자료는 뭔가요?</b><p>개인 개발자가 무료로 공개한 「플래노테이터(backnotprop/plannotator)」를 쉽게 정리했어요. AI 코딩 도구가 세운 계획·코드를 브라우저에 띄워 줄 긋고 메모를 단 뒤, 그 메모를 AI한테 한 번에 돌려보내는 도구예요. 회사 공식 도구는 아니에요.</p></div><div class="step"><span class="n">1</span><div><b>프로그램 설치 (한 번)</b><i>· 윈도우: PowerShell 을 열고
+<link rel="stylesheet" href="../../style.css"></head><body><div class="wrap"><div class="bar"><a class="back" href="../../">‹ 자료실</a><svg viewBox="0 0 120 104" width="46" xmlns="http://www.w3.org/2000/svg" aria-label="LIEN"><path d="M14 58 A46 46 0 0 1 106 58" fill="none" stroke="#181A16" stroke-width="6"/><text x="60" y="100" text-anchor="middle" font-family="Arial Black, Arial" font-weight="900" font-size="38" fill="#181A16">LIEN</text></svg><span style="width:70px"></span></div><div class="jr"><header class="hd"><div class="k">📩 따라 하기 자료</div><h1>AI가 세운 계획 고쳐서 돌려보내기 — 플래노테이터 설치 두 줄 · 처음 쓰는 순서</h1></header><div class="when">2026-12-01 정리</div><div class="old"><div class="exp"><b>이 자료는 뭔가요?</b><p>개인 개발자가 무료로 공개한 「플래노테이터(backnotprop/plannotator)」를 쉽게 정리했어요. AI 코딩 도구가 세운 계획·코드를 브라우저에 띄워 줄 긋고 메모를 단 뒤, 그 메모를 AI한테 한 번에 돌려보내는 도구예요. 회사 공식 도구는 아니에요.</p></div><div class="step"><span class="n">1</span><div><b>프로그램 설치 (한 번)</b><i>· 윈도우: PowerShell 을 열고
 irm https://plannotator.ai/install.ps1 | iex
 
 · 맥·리눅스: 터미널에서
@@ -31,5 +31,10 @@ curl -fsSL https://plannotator.ai/install.sh | bash
 · 「링크로 공유」는 링크를 가진 사람 누구나 볼 수 있어요. 큰 내용은 암호화돼 7일 뒤 지워지지만, 민감한 내용은 공유하지 마세요. 공유를 아예 끄려면 환경 변수 PLANNOTATOR_SHARE=disabled
 · 설치 명령어는 인터넷에서 받아 바로 실행하는 방식이라, 꼭 공식 주소(plannotator.ai)인지 확인하고 실행하세요
 · 화면은 영어예요</p></div><div class="exp"><b>공식 주소</b><p>· 원본 저장소: https://github.com/backnotprop/plannotator
-· 공식 사이트: https://plannotator.ai</p></div>
+· 공식 사이트: https://plannotator.ai</p></div></div><div class="fol"><b>내 앱의 한도·보안·돈 사고를 막는 자료, 매일 하나씩 정리해 드려요</b><a href="https://www.instagram.com/ai_lien_news/">@ai_lien_news 팔로우하기</a></div></div><script>document.addEventListener('click',function(ev){var b=ev.target.closest('[data-copy],.old .cp');if(!b)return;
+var t=b.hasAttribute('data-copy')?b.getAttribute('data-copy'):b.previousElementSibling.textContent,o=b.textContent;
+function ok(){b.textContent='복사됐어요';b.classList.add('done');setTimeout(function(){b.textContent=o;b.classList.remove('done')},1800)}
+function old(){var a=document.createElement('textarea');a.value=t;a.setAttribute('readonly','');a.style.cssText='position:fixed;left:-9999px;top:0';document.body.appendChild(a);a.select();a.setSelectionRange(0,t.length);var k=false;try{k=document.execCommand('copy')}catch(x){}a.remove();if(k)ok();else{b.textContent='글을 길게 눌러 복사해 주세요';setTimeout(function(){b.textContent=o},2600)}}
+if(b.textContent==='복사됐어요')return;
+if(navigator.clipboard&&window.isSecureContext)navigator.clipboard.writeText(t).then(ok,old);else old()});</script>
 <div class="foot">LIEN · 당신에게 꼭 필요한 AI 소식과 꿀팁<br><a href="https://www.instagram.com/ai_lien_news/">@ai_lien_news</a></div></div></body></html>

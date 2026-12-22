@@ -5,7 +5,7 @@
 <link rel="icon" href="../../icon.svg">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;700;800;900&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../../style.css"></head><body><div class="wrap"><div class="bar"><a class="back" href="../../">‹ 자료실</a><svg viewBox="0 0 120 104" width="46" xmlns="http://www.w3.org/2000/svg" aria-label="LIEN"><path d="M14 58 A46 46 0 0 1 106 58" fill="none" stroke="#181A16" stroke-width="6"/><text x="60" y="100" text-anchor="middle" font-family="Arial Black, Arial" font-weight="900" font-size="38" fill="#181A16">LIEN</text></svg><span style="width:70px"></span></div><span class="tag">따라 하기 자료</span><h2>AI로 만든 앱 보안 점검 — 해커가 해 보는 14가지와 점검 요청문</h2><div class="meta">2026-11-26</div><div class="exp"><b>왜 필요한가요?</b><p>AI 도구는 「돌아가는 앱」은 잘 만들지만, 시키지 않으면 「뚫리지 않는 앱」까지 챙기지 않아요. 웹 보안 단체 OWASP가 발표한 2025년 위험 10가지에서도 1위는 「권한 확인 실패」(주인이 맞는지 서버가 확인하지 않는 문제)였어요.</p></div><div class="exp"><b>나도 해당되나요?</b><p>· 로그인·회원·주문·결제·관리자 화면이 있다 → 14가지 전부
+<link rel="stylesheet" href="../../style.css"></head><body><div class="wrap"><div class="bar"><a class="back" href="../../">‹ 자료실</a><svg viewBox="0 0 120 104" width="46" xmlns="http://www.w3.org/2000/svg" aria-label="LIEN"><path d="M14 58 A46 46 0 0 1 106 58" fill="none" stroke="#181A16" stroke-width="6"/><text x="60" y="100" text-anchor="middle" font-family="Arial Black, Arial" font-weight="900" font-size="38" fill="#181A16">LIEN</text></svg><span style="width:70px"></span></div><div class="jr"><header class="hd"><div class="k">📩 따라 하기 자료</div><h1>AI로 만든 앱 보안 점검 — 해커가 해 보는 14가지와 점검 요청문</h1></header><div class="when">2026-11-26 정리</div><div class="old"><div class="exp"><b>왜 필요한가요?</b><p>AI 도구는 「돌아가는 앱」은 잘 만들지만, 시키지 않으면 「뚫리지 않는 앱」까지 챙기지 않아요. 웹 보안 단체 OWASP가 발표한 2025년 위험 10가지에서도 1위는 「권한 확인 실패」(주인이 맞는지 서버가 확인하지 않는 문제)였어요.</p></div><div class="exp"><b>나도 해당되나요?</b><p>· 로그인·회원·주문·결제·관리자 화면이 있다 → 14가지 전부
 · 랜딩 페이지 하나뿐인데 AI·지도·결제 같은 서비스 키를 쓴다 → 3번·13번은 꼭
 · 깃허브에 코드를 올린 적이 있다 → 13번은 꼭</p></div><div class="exp"><b>해커가 해 보는 14가지 (→ 막는 법)</b><p>1. 주소에 /admin 쳐 보기
    → 관리자 화면은 서버가 로그인·관리자 권한을 확인. 메뉴 숨기기는 막은 게 아님
@@ -45,5 +45,10 @@
 · AI 점검은 코드를 읽고 판단하는 것이라 놓칠 수 있어요. 돈이 오가는 서비스라면 전문가 점검도 받아 보세요
 · 남의 사이트에 이 방법을 시험하면 안 돼요. 내 앱에만 해요</p></div><div class="exp"><b>공식 주소</b><p>· OWASP 위험 10가지 2025 — 권한 확인 실패: https://owasp.org/Top10/2025/A01_2025-Broken_Access_Control/
 · 넥스트JS 환경 변수 안내: https://nextjs.org/docs/app/guides/environment-variables
-· 깃허브 민감한 정보 지우기: https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/removing-sensitive-data-from-a-repository</p></div>
+· 깃허브 민감한 정보 지우기: https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/removing-sensitive-data-from-a-repository</p></div></div><div class="fol"><b>내 앱의 한도·보안·돈 사고를 막는 자료, 매일 하나씩 정리해 드려요</b><a href="https://www.instagram.com/ai_lien_news/">@ai_lien_news 팔로우하기</a></div></div><script>document.addEventListener('click',function(ev){var b=ev.target.closest('[data-copy],.old .cp');if(!b)return;
+var t=b.hasAttribute('data-copy')?b.getAttribute('data-copy'):b.previousElementSibling.textContent,o=b.textContent;
+function ok(){b.textContent='복사됐어요';b.classList.add('done');setTimeout(function(){b.textContent=o;b.classList.remove('done')},1800)}
+function old(){var a=document.createElement('textarea');a.value=t;a.setAttribute('readonly','');a.style.cssText='position:fixed;left:-9999px;top:0';document.body.appendChild(a);a.select();a.setSelectionRange(0,t.length);var k=false;try{k=document.execCommand('copy')}catch(x){}a.remove();if(k)ok();else{b.textContent='글을 길게 눌러 복사해 주세요';setTimeout(function(){b.textContent=o},2600)}}
+if(b.textContent==='복사됐어요')return;
+if(navigator.clipboard&&window.isSecureContext)navigator.clipboard.writeText(t).then(ok,old);else old()});</script>
 <div class="foot">LIEN · 당신에게 꼭 필요한 AI 소식과 꿀팁<br><a href="https://www.instagram.com/ai_lien_news/">@ai_lien_news</a></div></div></body></html>

@@ -5,7 +5,7 @@
 <link rel="icon" href="../../icon.svg">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;700;800;900&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../../style.css"></head><body><div class="wrap"><div class="bar"><a class="back" href="../../">‹ 자료실</a><svg viewBox="0 0 120 104" width="46" xmlns="http://www.w3.org/2000/svg" aria-label="LIEN"><path d="M14 58 A46 46 0 0 1 106 58" fill="none" stroke="#181A16" stroke-width="6"/><text x="60" y="100" text-anchor="middle" font-family="Arial Black, Arial" font-weight="900" font-size="38" fill="#181A16">LIEN</text></svg><span style="width:70px"></span></div><span class="tag">따라 하기 자료</span><h2>AI 보안 점검법 — 설치 한 줄 · 그대로 붙여 넣는 요청문 · 결과 읽는 법</h2><div class="meta">2026-11-29</div><div class="exp"><b>이 자료는 뭔가요?</b><p>인터넷 보안 회사 클라우드플레어가 깃허브에 무료로 공개한 「보안 점검 설명서(security-audit-skill)」를 쉽게 정리했어요. AI 코딩 도구에 붙이면, AI가 내 서비스 코드를 여섯 단계로 뜯어보고 취약점을 찾아 보고서로 만들어 줘요.</p></div><div class="exp"><b>먼저 준비할 것</b><p>· 클로드 코드처럼 AI가 직접 파일을 읽고 명령을 실행하는 코딩 도구 (여러 AI를 동시에 나눠 돌릴 수 있어야 해요)
+<link rel="stylesheet" href="../../style.css"></head><body><div class="wrap"><div class="bar"><a class="back" href="../../">‹ 자료실</a><svg viewBox="0 0 120 104" width="46" xmlns="http://www.w3.org/2000/svg" aria-label="LIEN"><path d="M14 58 A46 46 0 0 1 106 58" fill="none" stroke="#181A16" stroke-width="6"/><text x="60" y="100" text-anchor="middle" font-family="Arial Black, Arial" font-weight="900" font-size="38" fill="#181A16">LIEN</text></svg><span style="width:70px"></span></div><div class="jr"><header class="hd"><div class="k">📩 따라 하기 자료</div><h1>AI 보안 점검법 — 설치 한 줄 · 그대로 붙여 넣는 요청문 · 결과 읽는 법</h1></header><div class="when">2026-11-29 정리</div><div class="old"><div class="exp"><b>이 자료는 뭔가요?</b><p>인터넷 보안 회사 클라우드플레어가 깃허브에 무료로 공개한 「보안 점검 설명서(security-audit-skill)」를 쉽게 정리했어요. AI 코딩 도구에 붙이면, AI가 내 서비스 코드를 여섯 단계로 뜯어보고 취약점을 찾아 보고서로 만들어 줘요.</p></div><div class="exp"><b>먼저 준비할 것</b><p>· 클로드 코드처럼 AI가 직접 파일을 읽고 명령을 실행하는 코딩 도구 (여러 AI를 동시에 나눠 돌릴 수 있어야 해요)
 · Node.js (설치 명령어에 필요)
 · 점검할 내 서비스의 코드 폴더</p></div><div class="step"><span class="n">1</span><div><b>설치 한 줄</b><i>점검할 코드 폴더에서 터미널을 열고 붙여 넣어요.
 
@@ -37,5 +37,10 @@ do a security review, output to ~/audits/my-project
 · confirmed 가 하나도 없다고 취약점이 없다는 뜻은 아니에요
 · 남의 서비스가 아니라 내가 만든 서비스에만 쓰세요
 · 돈이 오가는 서비스라면 전문가 점검도 같이 받아 보세요</p></div><div class="exp"><b>공식 주소</b><p>· 점검 설명서 원본: https://github.com/cloudflare/security-audit-skill
-· 클라우드플레어 공식 블로그 「Build your own vulnerability harness」</p></div>
+· 클라우드플레어 공식 블로그 「Build your own vulnerability harness」</p></div></div><div class="fol"><b>내 앱의 한도·보안·돈 사고를 막는 자료, 매일 하나씩 정리해 드려요</b><a href="https://www.instagram.com/ai_lien_news/">@ai_lien_news 팔로우하기</a></div></div><script>document.addEventListener('click',function(ev){var b=ev.target.closest('[data-copy],.old .cp');if(!b)return;
+var t=b.hasAttribute('data-copy')?b.getAttribute('data-copy'):b.previousElementSibling.textContent,o=b.textContent;
+function ok(){b.textContent='복사됐어요';b.classList.add('done');setTimeout(function(){b.textContent=o;b.classList.remove('done')},1800)}
+function old(){var a=document.createElement('textarea');a.value=t;a.setAttribute('readonly','');a.style.cssText='position:fixed;left:-9999px;top:0';document.body.appendChild(a);a.select();a.setSelectionRange(0,t.length);var k=false;try{k=document.execCommand('copy')}catch(x){}a.remove();if(k)ok();else{b.textContent='글을 길게 눌러 복사해 주세요';setTimeout(function(){b.textContent=o},2600)}}
+if(b.textContent==='복사됐어요')return;
+if(navigator.clipboard&&window.isSecureContext)navigator.clipboard.writeText(t).then(ok,old);else old()});</script>
 <div class="foot">LIEN · 당신에게 꼭 필요한 AI 소식과 꿀팁<br><a href="https://www.instagram.com/ai_lien_news/">@ai_lien_news</a></div></div></body></html>
